@@ -1,0 +1,121 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-16 14:47+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+#: .\templates\home.html:7
+msgid "Multi Language Website"
+msgstr "मल्टी लैंग्वेज वेबसाइट"
+
+#: .\templates\home.html:180
+msgid "My Website"
+msgstr "मेरी वेबसाइट"
+
+#: .\templates\home.html:189
+msgid "Home"
+msgstr "होम"
+
+#: .\templates\home.html:195
+msgid "Features"
+msgstr "फीचर्स"
+
+#: .\templates\home.html:201
+msgid "About"
+msgstr "हमारे बारे में"
+
+#: .\templates\home.html:207
+msgid "Contact"
+msgstr "संपर्क"
+
+#: .\templates\home.html:262
+msgid "Build Modern Websites With Django"
+msgstr "जैंगो के साथ आधुनिक वेबसाइट बनाएं"
+
+#: .\templates\home.html:266
+msgid ""
+"This website supports English Malayalam and Hindi languages dynamically."
+msgstr "यह वेबसाइट अंग्रेजी, मलयालम और हिंदी भाषाओं को डायनामिक रूप से सपोर्ट करती है।"
+
+#: .\templates\home.html:270
+msgid "Get Started"
+msgstr "शुरू करें"
+
+#: .\templates\home.html:295
+msgid "Our Features"
+msgstr "हमारी विशेषताएं"
+
+#: .\templates\home.html:299
+msgid "Beautiful design with multi language support."
+msgstr "मल्टी लैंग्वेज सपोर्ट के साथ सुंदर डिज़ाइन।"
+
+#: .\templates\home.html:309
+msgid "Fast"
+msgstr "तेज़"
+
+#: .\templates\home.html:313
+msgid "Optimized and fast loading pages."
+msgstr "ऑप्टिमाइज़ और तेज़ लोड होने वाले पेज।"
+
+#: .\templates\home.html:325
+msgid "Responsive"
+msgstr "रिस्पॉन्सिव"
+
+#: .\templates\home.html:329
+msgid "Works perfectly on mobile tablet and desktop."
+msgstr "मोबाइल, टैबलेट और डेस्कटॉप पर पूरी तरह काम करता है।"
+
+#: .\templates\home.html:341
+msgid "Multi Language"
+msgstr "मल्टी लैंग्वेज"
+
+#: .\templates\home.html:345
+msgid "Supports multiple languages dynamically."
+msgstr "एक से अधिक भाषाओं को डायनामिक रूप से सपोर्ट करता है।"
+
+#: .\templates\home.html:376
+msgid "About Us"
+msgstr "हमारे बारे में"
+
+#: .\templates\home.html:380
+msgid ""
+"We create modern Django applications with responsive design and "
+"international language support."
+msgstr "हम रिस्पॉन्सिव डिज़ाइन और अंतरराष्ट्रीय भाषा सपोर्ट के साथ आधुनिक Django एप्लिकेशन बनाते हैं।"
+
+#: .\templates\home.html:400
+msgid "Contact Us"
+msgstr "हमसे संपर्क करें"
+
+#: .\templates\home.html:408
+msgid "Your Name"
+msgstr "आपका नाम"
+
+#: .\templates\home.html:414
+msgid "Your Email"
+msgstr "आपका ईमेल"
+
+#: .\templates\home.html:420
+msgid "Message"
+msgstr "संदेश"
+
+#: .\templates\home.html:425
+msgid "Send Message"
+msgstr "संदेश भेजें"
+
+#: .\templates\home.html:440
+msgid "Copyright 2026 All Rights Reserved"
+msgstr "कॉपीराइट 2026 सर्वाधिकार सुरक्षित"
